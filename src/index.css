@@ -1,1 +1,15 @@
+/* Loads all of Tailwind's utility classes (Tailwind v4 syntax) */
 @import "tailwindcss";
+
+/*
+  @theme defines our design tokens: colors, fonts and so on, defined ONCE.
+  Tailwind turns each variable into classes automatically:
+  --color-brand-600 becomes bg-brand-600, text-brand-600, border-brand-600
+  To rebrand the whole app later, you change only these lines.
+*/
+@theme {
+  --color-brand-50: #eef2ff;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+}
